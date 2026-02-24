@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "delladeli"
+version = "0.1.0"
+description = "Slurm GPU/CPU/memory now-free estimator for Della"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+delladeli = "gpu_queue_capacity:main_entry"
+
+[tool.setuptools]
+py-modules = ["gpu_queue_capacity"]
